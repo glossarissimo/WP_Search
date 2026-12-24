@@ -4,24 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glossarissimo – Advanced search</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#123a66;--gold:#e3b23c;--bg:#f5f7fa;--card:#fff;--text:#172330;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--blue:#9cc3f0;--bg:#0f1823;--card:#182536;--text:#e8eef5}}
+:root{--blue:#123a66;--gold:#e3b23c;--text:#333;color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;padding:24px 16px;background:var(--bg);color:var(--text);font:17px/1.5 Georgia,serif}
-main{max-width:620px;margin:auto;background:var(--card);padding:24px;border-top:6px solid var(--gold)}
-h1{margin:0 0 20px;color:var(--blue);font-size:1.7rem}
-label{display:block;margin-bottom:16px}
-input,select,button{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;border:1px solid #7b8794;border-radius:4px;background:var(--card);color:var(--text)}
-button{background:var(--gold);border-color:var(--gold);color:#172330;font-weight:bold;cursor:pointer}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0 12px}
+body{margin:0;background:#fff;color:var(--text);font:18px/1.6 "PT Serif",Georgia,serif}
+.wrap{max-width:800px;margin:auto;padding:0 20px 40px}
+header{text-align:center}
+header img{display:block;width:100%;height:auto}
+.name{font-size:2rem;font-weight:700;margin:16px 0 0}
+.name a{color:var(--text);text-decoration:none}
+.tag{margin:4px 0 16px;color:#666;font-style:italic}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;padding:12px 0;border-block:1px solid #ddd;font-family:"PT Sans",sans-serif}
+h1{font-size:1.7rem;margin:32px 0 20px}
+label{display:block;margin-bottom:16px;font-family:"PT Sans",sans-serif}
+input,select,button{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;border:1px solid #bbb;border-radius:3px;background:#fff;color:var(--text)}
+button{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 12px}
 a{color:var(--blue)}
 </style>
 </head>
 <body>
+<div class="wrap">
+<header>
+<a href="https://glossarissimo.wordpress.com/"><img src="https://glossarissimo.wordpress.com/wp-content/uploads/2026/12/cropped-glossarissimo-banner-blue-gold-3.png" alt="Glossarissimo"></a>
+<p class="name"><a href="https://glossarissimo.wordpress.com/">📚 Glossarissimo!</a></p>
+<p class="tag">monolingual &amp; multilingual resources &amp; terminology for translators &amp; interpreters</p>
+<nav aria-label="Menu"><a href="https://glossarissimo.wordpress.com/">Home</a><a href="https://glossarissimo.wordpress.com/about/">About Glossarissimo</a><a href="https://glossarissimo.wordpress.com/submit/">Submit a resource</a><a href="./" aria-current="page">Search</a></nav>
+</header>
 <main>
-<h1>Search Glossarissimo</h1>
+<h1>Advanced search</h1>
 <form id="f">
 <label>Keyword<input id="q" type="search" placeholder="e.g. legal"></label>
 <div class="row">
@@ -31,8 +44,9 @@ a{color:var(--blue)}
 </div>
 <button type="submit">Search</button>
 </form>
-<p>Type the keyword in the language of the resource. <a href="https://glossarissimo.wordpress.com/">Back to Glossarissimo</a></p>
+<p>Type the keyword in the language of the resource.</p>
 </main>
+</div>
 <script>
 const languages = "en:English,fr:French,de:German,es:Spanish,it:Italian,ar:Arabic,ca:Catalan,ru:Russian,el:Greek,pt:Portuguese,pl:Polish,tr:Turkish,nl:Dutch,ja:Japanese,fi:Finnish,zh:Chinese,sv:Swedish,la:Latin,vi:Vietnamese,cs:Czech,ro:Romanian,uk:Ukrainian,da:Danish,sk:Slovak,et:Estonian,sl:Slovenian,eu:Basque,gl:Galician,hu:Hungarian,no:Norwegian,ka:Georgian,lv:Latvian,bg:Bulgarian,hr:Croatian,sq:Albanian,fa:Persian,sr:Serbian,lt:Lithuanian,ko:Korean,th:Thai,hi:Hindi,mt:Maltese";
 const formats = "pdf:PDF,doc:DOC,xls:XLS,ppt:PPT,txt:TXT,epub:EPUB,tmx:TMX,tbx:TBX,tool:Tool,cat:CAT tool,app:App,video:Video,blog:Blog";
